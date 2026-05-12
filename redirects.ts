@@ -14,4 +14,9 @@ export const redirects = [
         destination: "https://drive.google.com/file/d/1wRi09KrGMbReqSdgACLlVHeCboRcW8AU/view?usp=sharing",
         permanent: true,
     },
+    {
+        source: "/re-neet-plan",
+        destination: "https://drive.google.com/file/d/1mE-0OBUKeyfbIXdWLoxeQNrRrQ_pk5Bt/view?usp=sharing",
+        permanent: true,
+    },
 ];
